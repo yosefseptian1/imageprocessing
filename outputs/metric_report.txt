@@ -1,0 +1,30 @@
+=== METRIC REPORT (IoU, Dice, Precision, Recall, Accuracy) ===
+
+K-Medoids
+  IoU       : 0.5347
+  Dice      : 0.6968
+  Precision : 0.6390
+  Recall    : 0.7660
+  Accuracy  : 0.6921
+
+GMM
+  IoU       : 0.6022
+  Dice      : 0.7517
+  Precision : 0.6175
+  Recall    : 0.9606
+  Accuracy  : 0.7070
+
+KNN
+  IoU       : 0.7415
+  Dice      : 0.8516
+  Precision : 0.8459
+  Recall    : 0.8573
+  Accuracy  : 0.8619
+
+U-Net
+  IoU       : 0.5923
+  Dice      : 0.7439
+  Precision : 0.6941
+  Recall    : 0.8014
+  Accuracy  : 0.7452
+
